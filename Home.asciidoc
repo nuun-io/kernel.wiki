@@ -4,7 +4,7 @@ Nuun is a powerful and flexible inversion control micro-framework for building e
 
 Nuun brings a clean kernel/plugin design plus a JSR 330 compliant injection mechanism backed by 
 Google Guice. It is designed to be compatible with the major injection frameworks (spring, guice for now, 
-tapestry, picocontainer, jodd, etc to come ...). Nuun aims to be a future reference for enterprise
+tapestry, picocontainer, jodd, etc. to come). Nuun aims to be a future reference for enterprise
 application developement.
 
 
