@@ -15,5 +15,5 @@ Google Guice. It is designed to be compatible with the major injection framework
 application developement.
 
 Nuun makes a clear separation between *stack developers* and *business developers*.
-Stack developers will define conventions and high level technical aspects by creating [[nuun plugins]].
+Stack developers will define conventions and high level technical aspects by creating nuun plugins.
 Then business developers will create application using those conventions, free from configuration. They will be able to focus on the business not technical issues.
