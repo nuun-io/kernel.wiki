@@ -1,0 +1,12 @@
+Nuun is a powerful and flexible inversion control micro-framework for building enterprise class stack.
+
+Nuun brings a clean kernel/plugin design plus a JSR 330 compliant injection mechanism backed by 
+Google Guice. It is designed to be compatible with the major injection frameworks (spring, guice for now, 
+tapestry, picocontainer, jodd, etc to come ...). Nuun aims to be a future reference for enterprise
+application developement.
+
+
+Nuun makes a clear separation between stack developers and business developers.
+Stack developers will define convention and high level technical aspects by creating plugins.
+Then business developers will be free from configuration and will be able to focus on business
+issues not technical issues.
