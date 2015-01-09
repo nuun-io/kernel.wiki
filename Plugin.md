@@ -5,8 +5,8 @@ Plugin is the main API used by Nuun users. Its role is to provide scan request t
 Plugins can have different kind of concern:
 
 - Boostraping the application (WebPlugin, CLIPlugin, ITPlugin)
-- Implementing technical support for a third-party library
-- Implementing business convention
+- Implementing technical support for a third-party library (JMS, Apache Shiro, etc.)
+- Implementing business convention (Domain Driven Design)
 
 ## Create a Plugin
 
