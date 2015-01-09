@@ -4,10 +4,10 @@ For this, an enterprise stack is seen as the **set of Frameworks** managed by th
 
 Ideally, all these Frameworks comply same model / programming paradigm to **ensure consistency in the development** teams. For this, the Frameworks of the enterprise stack are based on common libraries that provide behavior, good practices and shared conventions.
 
-This imply to consider new concepts and new roles:
+This imply to consider **new concepts and new roles**:
 * New roles:
- * Stack developer: Architect / Designer designing and creating Frameworks. Often with a higher technical level and greater experience than business developers.
- * Business Developer: 'classic' Developers designing and creating business applications using the frameworks of the enterprise stack.
+ * **Stack developer**: Architect / Designer designing and creating Frameworks. Often with a higher technical level and greater experience than business developers.
+ * **Business Developer**: 'classic' Developers designing and creating business applications using the frameworks of the enterprise stack.
 * New concerns:
  * Nuun delegate behavior to Frameworks to using it,
  * But its interfaces should not be exposed by enterprise stack, neither API nor SPI.
