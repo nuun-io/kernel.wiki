@@ -1,5 +1,7 @@
 ## Dependency
 
+To use the testing features provided by Nuun add the following dependency to your pom.
+
 ```xml
 <dependency>
     <groupId>io.nuun</groupId>
