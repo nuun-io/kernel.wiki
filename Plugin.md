@@ -16,7 +16,7 @@ public class MyPlugin extends AbstractPlugin {
 }
 ```
 * Do some action at the plugin life cycle steps (See [[Plugin life cycle]]).
-* Implement methods the you need to make your request to the kernel (See [[Request API]]).
+* Do some requests to the kernel by implementing associated methods (See [[Request API]]).
 * If you have some classes to bind implements the following method (See [[Native module]]).
 
 ```java
