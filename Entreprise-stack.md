@@ -7,7 +7,7 @@ Ideally, all these Frameworks comply same model / programming paradigm to **ensu
 This imply to consider **new concepts and new roles**:
 * New roles:
  * **Stack developer**: Architect / Designer designing and creating Frameworks. Often with a higher technical level and greater experience than business developers.
- * **Business Developer**: 'classic' Developers designing and creating business applications using the frameworks of the enterprise stack.
+ * **Business Developer**: "classic" Developers designing and creating business applications using the frameworks of the enterprise stack.
 * New concerns:
  * Nuun delegate behavior to Frameworks to using it,
  * But its interfaces should not be exposed by enterprise stack, neither API nor SPI.
