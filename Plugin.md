@@ -15,8 +15,9 @@ public class MyPlugin extends AbstractPlugin {
     ...
 }
 ```
-* Implement methods the you need to make your request to the kernel.
-* If you have some classes to bind implements the following method.
+* Do some action at the plugin life cycle steps (See [[Plugin life cycle]]).
+* Implement methods the you need to make your request to the kernel (See [[Request API]]).
+* If you have some classes to bind implements the following method (See [[Native module]]).
 
 ```java
 @Override
@@ -24,6 +25,6 @@ public Object nativeUnitModule() {
     return new MyModule(classesToBind); // Could be a Guice Module
 }
 ```
-* Do some action at the plugin life cycle steps.
+* Use the API of other modules (See [[Dependencies]]).
 
 Notice that these steps are optional, is it regarding your needs.
