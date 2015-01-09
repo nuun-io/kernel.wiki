@@ -1,0 +1,29 @@
+Plugin is the main API used by Nuun users. Its role is to provide scan request to the kernel and compute the results to provide classes to bind to the DI engine (e.g. Guice Module).
+
+## Create a Plugin
+
+* Extend `AbstractPlugin`. This abstract class provides default method for the `Plugin` interface, so when you extend it, the only mandatory method is `public String name()`.
+
+```java
+public class MyPlugin extends AbstractPlugin {
+
+    @Override
+    public String name() {
+        return "my-plugin";
+    }
+
+    ...
+}
+```
+* Implement methods the you need to make your request to the kernel.
+* If you have some classes to bind implements the following method.
+
+```java
+@Override
+public Object nativeUnitModule() {
+    return new MyModule(classesToBind); // Could be a Guice Module
+}
+```
+* Do some action at the plugin life cycle steps.
+
+Notice that these steps are optional, is it regarding your needs.
