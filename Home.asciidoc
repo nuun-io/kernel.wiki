@@ -2,7 +2,7 @@ image::https://avatars0.githubusercontent.com/u/8421642[Nuun Logo]
  
 .*What*
 
-Nuun is a powerful *inversion of control micro-framework* for building enterprise class Java stacks and applications.
+Nuun is a powerful *inversion of control micro-framework* for building enterprise Java stacks and applications.
 
 .*Who*
 
