@@ -1,5 +1,13 @@
 Plugin is the main API used by Nuun users. Its role is to provide scan request to the kernel and compute the results to provide classes to bind to the DI engine (e.g. Guice Module).
 
+## Different types of plugin
+
+Plugins can have different kind of concern:
+
+- Boostraping the application (WebPlugin, CLIPlugin, ITPlugin)
+- Implementing technical support for a third-party library
+- Implementing business convention
+
 ## Create a Plugin
 
 * Extend `AbstractPlugin`. This abstract class provides default method for the `Plugin` interface, so when you extend it, the only mandatory method is `public String name()`.
