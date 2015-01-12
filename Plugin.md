@@ -23,6 +23,7 @@ public class MyPlugin extends AbstractPlugin {
     ...
 }
 ```
+* Register the plugin using the service loader. Add a file `io.nuun.kernel.api.Plugin` in the `META-INF/services` directory referring your plugin.
 * Do some action at the plugin life cycle steps (See [[Plugin life cycle]]).
 * Do some requests to the kernel by implementing associated methods (See [[Request API]]).
 * If you have some classes to bind implements the following method (See [[Native module]]).
