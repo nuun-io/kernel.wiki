@@ -6,7 +6,7 @@
 * ... [[Manifesto]]
 * Concepts
 * ... [[Framework]]
-* ... [[Entreprise stack]]
+* ... [[Entreprise Stack]]
 * ... [[API]]
 * ... [[SPI]]
 * ... [[Library]]
@@ -14,7 +14,7 @@
 * ... [[Dependency Injection]]
 * User manual
 * ... [[Kernel]]
-* ...... [[Kernel life cycle]]
+* ...... [[Kernel Life Cycle]]
 * ...... [[Kernel configuration]]
 * ... [[Plugin]]
 * ...... [[Plugin life cycle]]
@@ -27,7 +27,7 @@
 * Advanced topics
 * ... [[Multi-round plugin]]
 * ... [[SPI]]
-* ...... [[Dependency injection provider]]
+* ...... [[Dependency Injection Provider]]
 * ...... [[Concern]]
 * ...... [[Extension]]
 * Existing plugins
