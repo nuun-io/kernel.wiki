@@ -49,4 +49,18 @@ public Collection<ClasspathScanRequest> classpathScanRequests() {
 
 The results of the requests will be available in the `initContext` of the `init()` method.
 
+[source, java]
+----
+@Override
+public InitState init(InitContext initContext) {
+    Map<Class<? extends Annotation>, Collection<Class<?>>> scannedClassesByAnnotationClass =     initContext.scannedClassesByAnnotationClass();
+    for (Class<?> candidate : scannedClassesByAnnotationClass.get(Install.class)) {
+        ...
+    }
+
+    ...
+
+    return InitState.INITIALIZED;
+}
+----
 :Kametic Specification: https://github.com/kametic/specifications
