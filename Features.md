@@ -1,0 +1,5 @@
+- Classpath scan,
+- Dependency injection,
+- Modularity by design,
+- Provided plugins,
+- And lot more to come...
