@@ -41,7 +41,8 @@ Then register the requests as follows.
 @Override
 public Collection<ClasspathScanRequest> classpathScanRequests() {
     return classpathScanRequestBuilder()
-        .subtypeOf(DiagnosticInfoCollector.class).annotationType(Install.class).build();
+        .subtypeOf(DiagnosticInfoCollector.class)
+        .annotationType(Install.class).build();
 }
 ----
 
