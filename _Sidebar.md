@@ -27,7 +27,7 @@
 * Advanced topics
 * ... [[Multi-round plugin]]
 * ... [[SPI]]
-* ...... [[Dependency Injection Provider]]
+* ...... [[DI Provider]]
 * ...... [[Concern]]
 * ...... [[Extension]]
 * Existing plugins
