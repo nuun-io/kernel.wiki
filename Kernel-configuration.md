@@ -12,7 +12,7 @@ The Nuun kernel takes a kernel configuration in input. Here are all the possible
 
 You can create a kernel configuration using the `NuunCore` class.
 
-```
+```java
 KernelConfiguration configuration = NuunCore.newKernelConfiguration()
     .params(kernelParams)
     .withoutSpiPluginsLoader()
