@@ -1,4 +1,4 @@
-DI (Dependency Injection) is a design pattern which allows amongst other things to respect the **"Single Responsibility Principle" (SRP)**. This principle says that a module should have only one responsibility and one reason to change. To do its job, the module often needs dependencies. To respect the SRP, the module can't do its job and handle external dependencies. Moreover, the code would be confuse. That's why DI is used.
+DI (Dependency Injection) is a design pattern which allows amongst other things to respect the **"Single Responsibility Principle"** (SRP). This principle says that a module should have only one responsibility and one reason to change. To do its job, the module often needs dependencies. To respect the SRP, the module can't do its job and handle external dependencies. Moreover, the code would be confuse. That's why DI is used.
 
 We can see DI like **a pattern allowing IOC**, because it delegate a part of the control to lower layer allowing to focus on business or functional development.
 
