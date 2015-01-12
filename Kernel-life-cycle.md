@@ -15,4 +15,4 @@ The injector is created by combining nominal global modules and global modules t
 
 ## Stop
 
-This methods will stop all the plugins in the reverse order of the started plugins..
+This methods will stop all the plugins in the reverse order of the started plugins.
