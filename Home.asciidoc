@@ -19,4 +19,4 @@ Stack developers will define conventions and high level technical aspects by cre
 Then business developers will create application using those conventions, free from configuration. They will be able to focus on the business not technical issues.
 
 ### Community 
-We'd love to accept and share idea and advice with you. Join us on IRC at #nuun.
+We'd love to accept and share idea and advice with you. Join us on IRC at irc://irc.freenode.org/#nuun[#nuun].
