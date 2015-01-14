@@ -4,7 +4,7 @@
 * ... [[Motivation]]
 * ... [[Features]]
 * ... [[Manifesto]]
-* Concepts
+* Definitions
 * ... [[Framework]]
 * ... [[Entreprise Stack]]
 * ... [[API]]
@@ -12,6 +12,10 @@
 * ... [[Library]]
 * ... [[Inversion of Control]]
 * ... [[Dependency Injection]]
+* Concepts
+* ... [[UnitModule]]
+* ... [[GlobalModule]]
+* ... [[ObjectGraph]]
 * User manual
 * ... [[Kernel]]
 * ...... [[Kernel Life Cycle]]
