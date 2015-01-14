@@ -25,6 +25,7 @@
 * ...... [[Unit tests]]
 * ...... [[Integration tests]]
 * Advanced topics
+* ... [[Design Best Practices]]
 * ... [[Multi-round plugin]]
 * ... [[SPI]]
 * ...... [[DI Provider]]
