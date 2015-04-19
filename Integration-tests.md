@@ -42,7 +42,7 @@ For instance, if we want to test that we can't inject a service without using it
 
 ```java
 @Expect(ConfigurationException.class)
-@WithParams({Kernel.NUUN_ROOT_PACKAGE, "org.mycompany.myproject"})
+@WithParams({Kernel.NUUN_ROOT_PACKAGE, "org.mycompany.myproject2"})
 @RunWith(NuunITRunner.class)
 public class ServiceAIT {
     
@@ -55,6 +55,8 @@ public class ServiceAIT {
     }
 }
 ```
+
+> Notice that the root package is different in the two tests. This allows to isolate test cases and avoid the error case to break the other tests.
 
 ### Bindings
 
