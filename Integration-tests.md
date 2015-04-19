@@ -15,9 +15,9 @@ To use the testing features provided by Nuun add the following dependency to you
 
 ### JUnit runner
 
-Integration tests in Nuun are done using the `NuunITRunner`. This runner starts a Nuun kernel and bind the test class so you can inject bound class in it.
+Nuun provides a JUnit runner `NuunITRunner` for integration testing. This runner starts a Nuun kernel and bind the test class. This means that you can inject classes bound by Nuun in your test class.
 
-Nuun IT also provides a `@WithParams` annotation which allows to pass params to the kernel.
+Nuun IT also provides a `@WithParams` annotation which allows to pass params to the kernel. For instance, in the above example, we specify the `Kernel.NUUN_ROOT_PACKAGE` which indicates to the kernel the root package to scan. This can be very useful if you want to test different topology of bindings.
 
 ```java
 @WithParams({Kernel.NUUN_ROOT_PACKAGE, "org.mycompany.myproject"})
@@ -28,10 +28,30 @@ public class ServiceAIT {
     ServiceA serviceA;
     
     @Test
-    public void ServiceAShouldDoSomethingUseful() {
+    public void serviceAShouldDoSomethingUseful() {
         Assertions.assertThat(serviceA).isNotNull();
         serviceA.doSomethingUseful();
         ...
+    }
+}
+```
+
+Nuun also provides an `@Expect` annotation which allows to specify an expected exception. It can be used to test error cases.
+
+For instance, if we want to test that we can't inject a service without using its interface, we will do it as follows.
+
+```java
+@Expect(ConfigurationException.class)
+@WithParams({Kernel.NUUN_ROOT_PACKAGE, "org.mycompany.myproject"})
+@RunWith(NuunITRunner.class)
+public class ServiceAIT {
+    
+    @Inject
+    ServiceAImpl serviceA;
+    
+    @Test
+    public void implementationsShouldNotBeInjectable() {
+        Assertions.assertThat(serviceA).isNull();
     }
 }
 ```
