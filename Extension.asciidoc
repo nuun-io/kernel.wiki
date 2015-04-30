@@ -2,7 +2,7 @@ Kernel extensions provide an SPI to enhanced the kernel behavior.
 
 == Create a kernel extension
 
-1. Create a class which implements the `KernelExtension` interface
+1. Create a class implementing the `KernelExtension` interface
 2. Create a marker interface associated to the extension as follows:
 3. Register the extension using the service loader. Add a file `io.nuun.kernel.spi.KernelExtension` under `META-INF/services`.
 
