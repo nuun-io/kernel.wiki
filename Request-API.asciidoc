@@ -64,4 +64,9 @@ public InitState init(InitContext initContext) {
     return InitState.INITIALIZED;
 }
 ----
+
+== Ignore class in the scan
+
+All the class annotated by the nuun `@Ignore` annotation or any annotation ending with `Ignore`.
+
 :Kametic Specification: https://github.com/kametic/specifications
