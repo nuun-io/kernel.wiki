@@ -26,7 +26,6 @@
 * ...... [[Native Module]]
 * ...... [[Dependencies]]
 * ... Tests
-* ...... [[Unit Tests]]
 * ...... [[Integration Tests]]
 * Advanced topics
 * ... [[Design Best Practices]]
