@@ -31,6 +31,7 @@
 * Advanced topics
 * ... [[Design Best Practices]]
 * ... [[Multi-Round Plugin]]
+* ... [[Kernel param aliases]]
 * ... [[SPI]]
 * ...... [[DI Provider]]
 * ...... [[Concern]]
