@@ -1,0 +1,10 @@
+Aliases allow you to reuse Nuun plugins with your params conventions.
+
+For instance if you use a plugin from another plugin distribution which use key like `distro1.param1`.
+You can create an alias `myDistro.param1` for the parameter key. Like this your user will have a more
+coherent experience.
+
+For adding aliases override the following method in your plugin:
+
+
+    Map<String, String> kernelParametersAliases();
