@@ -1,6 +1,6 @@
 # Content
  
-* Introduction
+* [Introduction](https://github.com/nuun-io/kernel/wiki)
 * ... [[Motivation]]
 * ... [[Features]]
 * ... [[Manifesto]]
