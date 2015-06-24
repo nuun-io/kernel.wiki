@@ -1,6 +1,6 @@
-Nuun focuses on achieving a framework allowing the realization of corporate stack.
+Nuun IO focuses on giving building blocks allowing the realization of small to medium personnal toolbox or big corporate stack.
 
-In this sense, the Nuun project targets software architects and professional developers whose one of the tasks is the creation of frameworks or homemade tools giving them the ability to automate or industrialise all their developments.
+In this sense, Nuun IO targets software architects and professional developers whose one of the tasks is the creation of frameworks or homemade tools giving them the ability to automate or industrialise all their developments.
 
 When Nuun was created, the challenge then was to provide a business stack, with certain characteristics:
 
