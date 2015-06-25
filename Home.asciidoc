@@ -11,7 +11,9 @@ Nuun mainly targets non casual developers, we mean *professional developers*, *m
 .*How*
 
 Nuun brings a clean Kernel/Plugin architecture plus a JSR 330 compliant injection mechanism backed by 
-Google Guice. It is designed to be compatible with the major injection frameworks (Spring, Google Guice for now, Tapestry, Picocontainer, Jodd, etc. to come). Nuun aims to be a future reference for enterprise
+Google Guice. The Kernel/Plugin protocol is an implementation of the *Inversion Of Control* pattern, which gives users new possibility. 
+
+It is designed to be *compatible with the major injection frameworks* (Spring, Google Guice for now, Tapestry, Picocontainer, Jodd, etc. to come). Nuun aims to be a future reference for enterprise
 application developement.
 
 Nuun makes a clear separation between *stack developers* and *business developers*.
