@@ -4,18 +4,6 @@
 * ... [[Motivation]]
 * ... [[Features]]
 * ... [[Manifesto]]
-* Definitions
-* ... [[Framework]]
-* ... [[Entreprise Stack]]
-* ... [[API]]
-* ... [[SPI]]
-* ... [[Library]]
-* ... [[Inversion of Control]]
-* ... [[Dependency Injection]]
-* Concepts
-* ... [[UnitModule]]
-* ... [[GlobalModule]]
-* ... [[ObjectGraph]]
 * User manual
 * ... [[Kernel]]
 * ...... [[Kernel Life Cycle]]
@@ -35,4 +23,15 @@
 * ...... [[DI Provider]]
 * ...... [[Concern]]
 * ...... [[Extension]]
-* Existing plugins
+* Definitions
+* ... [[Framework]]
+* ... [[Entreprise Stack]]
+* ... [[API]]
+* ... [[SPI]]
+* ... [[Library]]
+* ... [[Inversion of Control]]
+* ... [[Dependency Injection]]
+* Concepts
+* ... [[UnitModule]]
+* ... [[GlobalModule]]
+* ... [[ObjectGraph]]
