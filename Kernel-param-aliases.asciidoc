@@ -1,4 +1,4 @@
-**Story:** you are creating a stack of Nuun plugin and you want a coherent experience for your stack users. So you have normalized all the kernel param keys. For instance, all the keys should start by `jd.stack`. The problem is that you want to use a plugin which doesn't follow your param conventions.
+**Story:** you are creating a stack of Nuun plugins and you want a coherent experience for your stack users. So you have normalized all the kernel param keys. For instance, all the keys should start by `jd.stack`. The problem is that you want to use a plugin which doesn't follow your param conventions.
 
 **Solution:** Create a plugin specifying an alias using your conventions for this param. Like this, all your plugin will be able to acess a normalized param. The alias will also be used to start the kernel.
 
