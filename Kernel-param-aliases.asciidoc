@@ -1,8 +1,7 @@
-Aliases allow you to reuse Nuun plugins with your params conventions.
+**Story:** you are creating a stack of Nuun plugin and you want a coherent experience for your stack users. So you have normalized all the kernel param keys. For instance, all the keys should start by `jd.stack`. The problem is that you want to use a plugin which doesn't follow your param conventions.
 
-For instance if you use a plugin from another plugin distribution which use key like `distro1.param1`.
-You can create an alias `myDistro.param1` for the parameter key. Like this your user will have a more
-coherent experience.
+**Solution:** Create a plugin specifying an alias using your conventions for this param. Like this, all your plugin will be able to acess a normalized param. The alias will also be used to start the kernel.
+
 
 For adding aliases override the following method in your plugin:
    
