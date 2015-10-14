@@ -1,13 +1,9 @@
-The Nuun kernel takes a kernel configuration in input. 
-
-You can create a kernel configuration using the `NuunCore` class.
+Create a kernel using the `NuunCore` class. It accepts a `KernelConfiguration`, a builder for initializing the kernel.
 
 ```java
 KernelConfiguration configuration = NuunCore.newKernelConfiguration()
     .params("key1", "val1", "key2", "val2")
-    .withoutSpiPluginsLoader()
-    .plugins(plugins)
-    .plugins(createInternalPluginFromModules();
+    .addPlugin(MyAdditionalPlugin.class);
 
 NuunCore.createKernel(configuration);
 ```
