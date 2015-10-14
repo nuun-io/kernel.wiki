@@ -4,7 +4,7 @@ You can create a kernel configuration using the `NuunCore` class.
 
 ```java
 KernelConfiguration configuration = NuunCore.newKernelConfiguration()
-    .params(kernelParams)
+    .params("key1", "val1", "key2", "val2")
     .withoutSpiPluginsLoader()
     .plugins(plugins)
     .plugins(createInternalPluginFromModules();
